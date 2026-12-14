@@ -1,0 +1,20 @@
+{
+  "rows": [
+    {"month": "2026-01", "dram_ddr4_8gb": 11.50, "nand_mlc_128gb": 9.46},
+    {"month": "2026-02", "dram_ddr4_8gb": 13.00, "nand_mlc_128gb": 12.67},
+    {"month": "2026-03", "dram_ddr4_8gb": 13.00, "nand_mlc_128gb": 17.73},
+    {"month": "2026-04", "dram_ddr4_8gb": 16.00, "nand_mlc_128gb": 24.16},
+    {"month": "2026-05", "dram_ddr4_8gb": 20.00, "nand_mlc_128gb": 26.50},
+    {"month": "2026-06", "dram_ddr4_8gb": 21.00, "nand_mlc_128gb": 28.82},
+    {"month": "2026-07", "dram_ddr4_8gb": 24.00, "nand_mlc_128gb": 30.05},
+    {"month": "2026-08", "dram_ddr4_8gb": 25.00, "nand_mlc_128gb": 30.48},
+    {"month": "2026-09", "dram_ddr4_8gb": 26.00, "nand_mlc_128gb": 30.61},
+    {"month": "2026-10", "dram_ddr4_8gb": 27.50, "nand_mlc_128gb": 30.61},
+    {"month": "2026-11", "dram_ddr4_8gb": 28.00, "nand_mlc_128gb": 28.20}
+  ],
+  "meta": [
+    {"label": "출처", "value": "D램익스체인지(트렌드포스) 월간 고정거래가 발표를 인용한 국내 보도(연합뉴스·뉴스1·한국경제·글로벌이코노믹 등)"},
+    {"label": "단위", "value": "달러. D램은 PC용 DDR4 8Gb(1Gx8), 낸드는 메모리카드·USB용 MLC 128Gb(16Gx8) 월평균 고정거래가"},
+    {"label": "모은 날", "value": "2026-12-12"}
+  ]
+}

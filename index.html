@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f6f7f9" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0f1115" media="(prefers-color-scheme: dark)">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="메모리트래커">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="stylesheet" href="style.css">
+<title>메모리 가격 · 빅테크 설비투자 트래커</title>
+</head>
+<body>
+<div class="wrap">
+
+  <header id="top">
+    <div class="headrow">
+      <h1>메모리 가격 · 빅테크 설비투자 트래커</h1>
+      <button class="reload" id="reload" type="button">새로고침</button>
+    </div>
+    <p class="lede"><span id="tk-month">—</span> 고정거래가는 D램 <b id="tk-dram">—</b>(전월 대비 <b id="tk-dram-mom">—</b>), 낸드 <b id="tk-nand">—</b>(<b id="tk-nand-mom">—</b>)입니다. DDR5 16Gb 칩은 고정거래가 <b id="tk-d5c">—</b>(전월 대비 <b id="tk-d5c-mom">—</b>), 현물가 <b id="tk-d5s">—</b>(<span id="tk-d5s-date">—</span>, 고점 대비 <b id="tk-d5s-peak">—</b>)입니다. 빅테크 4사의 2027년 설비투자 컨센서스는 <b id="tk-c27">—</b>로, 올해 가이던스 대비 <b id="tk-growth">—</b>입니다.</p>
+    <p class="sub">데이터 기준일 <span id="asof">—</span> · 새 발표가 나오면 data 폴더의 파일을 바꿔야 숫자가 바뀝니다.</p>
+  </header>
+
+  <nav class="tabs" aria-label="바로가기">
+    <a href="#kpis">요약</a><a href="#prices">DDR4·낸드</a><a href="#ddr5">DDR5</a><a href="#outlook">전망</a><a href="#capex">설비투자</a><a href="#watch">일정</a>
+  </nav>
+
+  <section id="kpis" aria-label="핵심 지표">
+    <div class="kpis">
+      <div class="card">
+        <div class="label">D램 고정거래가 (PC용 DDR4 8Gb)</div>
+        <div class="val" id="kpi-dram">—</div>
+        <div class="foot">전월 대비 <span id="kpi-dram-mom">—</span> · <span id="kpi-dram-month">—</span> 평균</div>
+      </div>
+      <div class="card">
+        <div class="label">낸드 고정거래가 (MLC 128Gb)</div>
+        <div class="val" id="kpi-nand">—</div>
+        <div class="foot">전월 대비 <span id="kpi-nand-mom">—</span> · <span id="kpi-nand-month">—</span> 평균</div>
+      </div>
+      <div class="card">
+        <div class="label">DDR5 16Gb 칩 고정거래가</div>
+        <div class="val" id="kpi-d5c">—</div>
+        <div class="foot">전월 대비 <span id="kpi-d5c-mom">—</span> · <span id="kpi-d5c-month">—</span> 평균</div>
+      </div>
+      <div class="card">
+        <div class="label">DDR5 16Gb 칩 현물가</div>
+        <div class="val" id="kpi-d5s">—</div>
+        <div class="foot">고점 대비 <span id="kpi-d5s-peak">—</span> · <span id="kpi-d5s-date">—</span> 시세</div>
+      </div>
+      <div class="card">
+        <div class="label">빅테크 4사 2026 설비투자 가이던스</div>
+        <div class="val" id="kpi-g26">—</div>
+        <div class="foot">각 사 중간값 합계 · 10월 말 기준</div>
+      </div>
+      <div class="card">
+        <div class="label">빅테크 4사 2027 설비투자 컨센서스</div>
+        <div class="val" id="kpi-c27">—</div>
+        <div class="foot">2026 대비 <span id="kpi-growth">—</span> · 증권가 추정</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="prices">
+    <h2>PC용 DDR4·낸드 고정거래가 (2026년, 달러)</h2>
+    <div class="grid2">
+      <div class="card">
+        <div class="label">월평균 고정거래가</div>
+        <div class="legend"><span><i class="sw" data-series="0"></i>D램 DDR4 8Gb</span><span><i class="sw" data-series="1"></i>낸드 MLC 128Gb</span></div>
+        <div class="chart" id="prices-chart"></div>
+      </div>
+      <div class="card">
+        <div class="label">전월 대비 변화율 (%) · 오름폭이 줄어드는지 보는 지표</div>
+        <div class="legend"><span><i class="sw" data-series="0"></i>D램</span><span><i class="sw" data-series="1"></i>낸드</span></div>
+        <div class="chart" id="mom-chart"></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="ddr5">
+    <h2>DDR5 가격: 고정거래가와 현물가 (2026년, 달러)</h2>
+    <div class="grid2">
+      <div class="card">
+        <div class="label">DDR5 16Gb 칩 · 현물가는 1~8월 월평균, 9월부터 확인된 일자별 시세 · 점선은 고점 대비 10% 단위 하락선</div>
+        <div class="ctlrow">
+          <div class="legend"><span><i class="sw" data-series="0"></i>고정거래가 (월)</span><span><i class="sw" data-series="1"></i>현물가</span></div>
+          <select id="ddr5-ref" aria-label="점선 기준">
+            <option value="spot" selected>점선: 현물가 고점 기준</option>
+            <option value="contract">점선: 고정거래가 고점 기준</option>
+            <option value="none">점선 없음</option>
+          </select>
+        </div>
+        <div class="chart" id="ddr5-chip-chart"></div>
+      </div>
+      <div class="card">
+        <div class="label">PC용 DDR5 16GB 모듈 고정거래가 (월)</div>
+        <div class="chart" id="ddr5-module-chart"></div>
+      </div>
+    </div>
+    <p class="sub">현물가는 유통 시장에서 매일 거래되는 가격이라 대형 고객사와의 계약가(고정거래가)보다 먼저 움직이는 경향이 있습니다. 서버용 DDR5 계약가는 월별로 공개되지 않아 넣지 못했습니다.</p>
+  </section>
+
+  <section id="outlook">
+    <h2>트렌드포스 계약가 전망 (전 분기 대비)</h2>
+    <div class="card">
+      <div class="label">분기별 계약가 변화율 전망 범위 (%) · 수치 없이 방향만 나온 전망은 화살표로 표시</div>
+      <div class="legend"><span><i class="sw" data-series="0"></i>범용 D램</span><span><i class="sw" data-series="1"></i>낸드</span></div>
+      <div class="chart" id="outlook-chart"></div>
+    </div>
+    <div class="card">
+      <div class="tablewrap">
+        <table>
+          <thead><tr><th>제품</th><th>시기</th><th class="num">전망</th><th>비고</th></tr></thead>
+          <tbody id="outlook-rows"></tbody>
+        </table>
+      </div>
+      <p class="sub">트렌드포스 11월 말 발표 기준입니다. 범용 D램은 기본 시나리오이고, 수요가 예상보다 빨리 식으면 하락 시점이 2027년 4분기로 당겨질 수 있다고 봤습니다.</p>
+    </div>
+  </section>
+
+  <section id="capex">
+    <h2>빅테크 설비투자 (억달러)</h2>
+    <div class="card">
+      <div class="label">2026 가이던스(중간값)와 2027 컨센서스</div>
+      <div class="legend"><span><i class="sw" data-series="0"></i>2026 가이던스 (중간값)</span><span><i class="sw" data-series="1"></i>2027 컨센서스</span></div>
+      <div class="chart" id="capex-chart"></div>
+    </div>
+    <div class="grid2">
+      <div class="card">
+        <div class="label">분기별 설비투자 (2026년)</div>
+        <div class="legend"><span><i class="sw" data-series="0"></i>아마존</span><span><i class="sw" data-series="1"></i>알파벳</span><span><i class="sw" data-series="2"></i>마이크로소프트</span><span><i class="sw" data-series="3"></i>메타</span></div>
+        <div class="chart" id="capex-q-chart"></div>
+      </div>
+      <div class="card">
+        <div class="label">설비투자 / 영업현금흐름 (3분기, %) · 100%를 넘는 막대(빨간색)는 번 현금보다 더 투자한 회사</div>
+        <div class="chart" id="capex-ocf-chart"></div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="tablewrap">
+        <table>
+          <thead><tr><th>회사</th><th class="num">3분기 설비투자</th><th class="num">2026 가이던스</th><th class="num">2027 컨센서스</th><th class="num">설비투자 / 영업현금흐름</th><th>2027년에 대해 한 말</th></tr></thead>
+          <tbody id="capex-rows"></tbody>
+        </table>
+      </div>
+      <p class="sub">단위는 억달러입니다. 설비투자 정의는 회사마다 달라서(마이크로소프트·메타는 금융리스 포함, 아마존 가이던스는 현금 기준) 단순 비교에는 한계가 있습니다.</p>
+    </div>
+  </section>
+
+  <section id="watch">
+    <h2>다음에 볼 일정</h2>
+    <ul class="list">
+      <li>매월 말일 전후: D램익스체인지 월간 고정거래가 발표</li>
+      <li>2027년 1월 초: 삼성전자 4분기 잠정실적</li>
+      <li>2027년 1월 말~2월 초: 빅테크 4분기 실적과 2027년 설비투자 가이던스 (알파벳은 4분기 실적 때 2027년 수치를 내겠다고 밝힘)</li>
+    </ul>
+    <details>
+      <summary>용어와 데이터 기준</summary>
+      <ul class="list">
+        <li>고정거래가: 메모리 업체가 PC·서버 제조사 같은 대형 고객사와 계약하는 가격입니다. 매장 소매가와 다릅니다.</li>
+        <li>PC용 DDR4 8Gb와 MLC 128Gb는 범용 메모리 가격 흐름을 보는 대표 지표일 뿐, 삼성전자의 실제 판매 제품(서버용 DDR5, HBM, 기업용 SSD 등) 가격과는 다릅니다.</li>
+        <li>2027 컨센서스는 11월 말 증권가 추정치 평균이며 회사가 발표한 숫자가 아닙니다.</li>
+        <li>모든 숫자는 공개 보도와 증권사 자료에서 모은 것이라 자동으로 갱신되지 않습니다.</li>
+      </ul>
+    </details>
+  </section>
+
+  <footer id="sources"></footer>
+</div>
+
+<script src="d3.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

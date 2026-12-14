@@ -1,0 +1,310 @@
+{
+ "rows": [
+  {
+   "date": "2026-01-15",
+   "series": "contract",
+   "value": 28.5,
+   "basis": "월 고정거래가"
+  },
+  {
+   "date": "2026-02-15",
+   "series": "contract",
+   "value": 30.0,
+   "basis": "월 고정거래가"
+  },
+  {
+   "date": "2026-03-15",
+   "series": "contract",
+   "value": 31.0,
+   "basis": "월 고정거래가"
+  },
+  {
+   "date": "2026-04-15",
+   "series": "contract",
+   "value": 35.0,
+   "basis": "월 고정거래가"
+  },
+  {
+   "date": "2026-05-15",
+   "series": "contract",
+   "value": 37.5,
+   "basis": "월 고정거래가"
+  },
+  {
+   "date": "2026-06-15",
+   "series": "contract",
+   "value": 40.0,
+   "basis": "월 고정거래가"
+  },
+  {
+   "date": "2026-07-15",
+   "series": "contract",
+   "value": 45.0,
+   "basis": "월 고정거래가"
+  },
+  {
+   "date": "2026-08-15",
+   "series": "contract",
+   "value": 46.5,
+   "basis": "월 고정거래가"
+  },
+  {
+   "date": "2026-09-15",
+   "series": "contract",
+   "value": 48.0,
+   "basis": "월 고정거래가"
+  },
+  {
+   "date": "2026-10-15",
+   "series": "contract",
+   "value": 50.0,
+   "basis": "월 고정거래가"
+  },
+  {
+   "date": "2026-11-15",
+   "series": "contract",
+   "value": 51.0,
+   "basis": "월 고정거래가"
+  },
+  {
+   "date": "2026-01-15",
+   "series": "module",
+   "value": 134,
+   "basis": "월 고정거래가"
+  },
+  {
+   "date": "2026-02-15",
+   "series": "module",
+   "value": 140,
+   "basis": "월 고정거래가"
+  },
+  {
+   "date": "2026-03-15",
+   "series": "module",
+   "value": 142,
+   "basis": "월 고정거래가"
+  },
+  {
+   "date": "2026-04-15",
+   "series": "module",
+   "value": 201,
+   "basis": "월 고정거래가"
+  },
+  {
+   "date": "2026-05-15",
+   "series": "module",
+   "value": 205,
+   "basis": "월 고정거래가"
+  },
+  {
+   "date": "2026-06-15",
+   "series": "module",
+   "value": 209,
+   "basis": "월 고정거래가"
+  },
+  {
+   "date": "2026-07-15",
+   "series": "module",
+   "value": 238,
+   "basis": "월 고정거래가"
+  },
+  {
+   "date": "2026-08-15",
+   "series": "module",
+   "value": 247,
+   "basis": "월 고정거래가"
+  },
+  {
+   "date": "2026-09-15",
+   "series": "module",
+   "value": 247,
+   "basis": "월 고정거래가"
+  },
+  {
+   "date": "2026-10-15",
+   "series": "module",
+   "value": 275,
+   "basis": "월 고정거래가"
+  },
+  {
+   "date": "2026-11-15",
+   "series": "module",
+   "value": 280,
+   "basis": "월 고정거래가"
+  },
+  {
+   "date": "2026-01-15",
+   "series": "spot",
+   "value": 34.34,
+   "basis": "월평균"
+  },
+  {
+   "date": "2026-02-15",
+   "series": "spot",
+   "value": 38.25,
+   "basis": "월평균"
+  },
+  {
+   "date": "2026-03-15",
+   "series": "spot",
+   "value": 38.98,
+   "basis": "월평균"
+  },
+  {
+   "date": "2026-04-15",
+   "series": "spot",
+   "value": 37.87,
+   "basis": "월평균"
+  },
+  {
+   "date": "2026-05-15",
+   "series": "spot",
+   "value": 40.66,
+   "basis": "월평균"
+  },
+  {
+   "date": "2026-06-15",
+   "series": "spot",
+   "value": 44.95,
+   "basis": "월평균"
+  },
+  {
+   "date": "2026-07-15",
+   "series": "spot",
+   "value": 49.03,
+   "basis": "월평균"
+  },
+  {
+   "date": "2026-08-15",
+   "series": "spot",
+   "value": 52.84,
+   "basis": "월평균"
+  },
+  {
+   "date": "2026-09-02",
+   "series": "spot",
+   "value": 54.25,
+   "basis": "일별 시세"
+  },
+  {
+   "date": "2026-09-10",
+   "series": "spot",
+   "value": 54.33,
+   "basis": "일별 시세"
+  },
+  {
+   "date": "2026-09-18",
+   "series": "spot",
+   "value": 56.0,
+   "basis": "일별 시세"
+  },
+  {
+   "date": "2026-09-24",
+   "series": "spot",
+   "value": 57.667,
+   "basis": "일별 시세"
+  },
+  {
+   "date": "2026-09-30",
+   "series": "spot",
+   "value": 57.9,
+   "basis": "일별 시세"
+  },
+  {
+   "date": "2026-10-09",
+   "series": "spot",
+   "value": 58.9,
+   "basis": "일별 시세"
+  },
+  {
+   "date": "2026-10-14",
+   "series": "spot",
+   "value": 60.1,
+   "basis": "일별 시세"
+  },
+  {
+   "date": "2026-10-23",
+   "series": "spot",
+   "value": 61.267,
+   "basis": "일별 시세"
+  },
+  {
+   "date": "2026-10-30",
+   "series": "spot",
+   "value": 61.5,
+   "basis": "일별 시세"
+  },
+  {
+   "date": "2026-11-03",
+   "series": "spot",
+   "value": 61.5,
+   "basis": "일별 시세"
+  },
+  {
+   "date": "2026-11-05",
+   "series": "spot",
+   "value": 60.667,
+   "basis": "일별 시세"
+  },
+  {
+   "date": "2026-11-11",
+   "series": "spot",
+   "value": 60.233,
+   "basis": "일별 시세"
+  },
+  {
+   "date": "2026-11-17",
+   "series": "spot",
+   "value": 60.33,
+   "basis": "일별 시세"
+  },
+  {
+   "date": "2026-11-19",
+   "series": "spot",
+   "value": 60.667,
+   "basis": "일별 시세"
+  },
+  {
+   "date": "2026-11-26",
+   "series": "spot",
+   "value": 60.8,
+   "basis": "일별 시세"
+  },
+  {
+   "date": "2026-12-04",
+   "series": "spot",
+   "value": 57.833,
+   "basis": "일별 시세"
+  },
+  {
+   "date": "2026-12-09",
+   "series": "spot",
+   "value": 56.167,
+   "basis": "일별 시세"
+  },
+  {
+   "date": "2026-12-11",
+   "series": "spot",
+   "value": 54.833,
+   "basis": "일별 시세"
+  }
+ ],
+ "meta": [
+  {
+   "label": "항목",
+   "value": "contract = DDR5 16Gb(2Gx8) 칩 고정거래가, module = PC용 DDR5 16GB SO-DIMM/U-DIMM 모듈 고정거래가, spot = DDR5 16Gb(2Gx8) 4800/5600 칩 현물가. 단위 달러"
+  },
+  {
+   "label": "출처",
+   "value": "트렌드포스(D램익스체인지) 월간 고정가와 현물가. 고정가는 키움증권·SK증권 정리와 국내 보도, 현물가 1~8월은 트렌드포스 DataTrack 월평균, 9월부터는 트렌드포스 현물 세션 평균을 인용한 보도·시세 사이트"
+  },
+  {
+   "label": "날짜 표기",
+   "value": "월 단위 값은 그 달 15일로 표기"
+  },
+  {
+   "label": "모은 날",
+   "value": "2026-12-12"
+  }
+ ]
+}
